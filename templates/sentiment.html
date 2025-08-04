@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+
+{% block content %}
+  <div class="text-center mb-4">
+    <h3><i class="bi bi-bar-chart-line text-success me-2"></i>Sentiment Analysis</h3>
+    <p class="text-muted">View word clouds for positive, neutral, and negative sentiments.</p>
+  </div>
+
+  <div class="text-center">
+    {% for image in image_files %}
+      <img src="{{ url_for('static', filename=image) }}" class="img-fluid rounded shadow m-3" alt="Sentiment Chart">
+    {% endfor %}
+  </div>
+{% endblock %}
